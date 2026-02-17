@@ -1,0 +1,15 @@
+{
+  "tema": "Listas de comprensión",
+  "nivel": "básico",
+  "respuesta_breve": "Las listas de comprensión son una forma concisa de crear listas en Python. Permiten generar una nueva lista aplicando una expresión a cada elemento de un iterable, opcionalmente filtrando elementos con una condición, todo en una sola línea de código. Se deben usar cuando la lógica de creación es simple para mejorar la legibilidad y eficiencia.",
+  "ejemplo_codigo": "numeros = [1, 2, 3, 4, 5]\n# Crear una lista con los cuadrados de los números pares\ncuadrados_pares = [x**2 for x in numeros if x % 2 == 0]\nprint(cuadrados_pares)  # Salida: [4, 16]",
+  "errores_comunes": [
+    "Crear listas de comprensión demasiado complejas que sacrifican la legibilidad del código.",
+    "Olvidar que el resultado siempre es una nueva lista, no modifica la original.",
+    "Confundir el orden de la sintaxis: la expresión siempre va al principio."
+  ],
+  "quiz": [
+    "¿Cuál es la estructura básica de una lista de comprensión en Python?",
+    "¿Es obligatorio incluir una condición 'if' dentro de una lista de comprensión?"
+  ]
+}

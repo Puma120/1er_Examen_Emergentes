@@ -1,0 +1,13 @@
+{
+  "tema": "Listas de comprensión",
+  "nivel": "intermedio",
+  "respuesta_breve": "Las listas de comprensión son una forma eficiente de crear listas en Python. Son similares a los bucles for, pero más concisos y rápidos. Se utilizan cuando necesitas generar una lista a partir de otra secuencia.",
+  "ejemplo_codigo": "cuadrados = [x**2 for x in range(5)]",
+  "errores_comunes": [
+    "Usar listas de comprensión para operaciones que no son simples, como funciones complejas o condiciones complicadas; usar bucles for cuando se requiere una lista de resultados"
+  ],
+  "quiz": [
+    "¿Cuál es la diferencia principal entre un bucle for y una lista de comprensión en Python?",
+    "¿Cómo puedes utilizar una lista de comprensión para generar múltiples listas a partir de una sola secuencia?"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "tema": "Diccionarios",
+  "nivel": "básico",
+  "respuesta_breve": "En Python, los diccionarios se crean usando llaves {} o la función dict(). Se acceden y modifican utilizando las claves.",
+  "ejemplo_codigo": "{ 'nombre': 'Juan', 'edad': 25 }",
+  "errores_comunes": [
+    "Usar corchetes [] en lugar de llaves {} para crear diccionarios",
+    "Olvidarse de usar comillas simples o dobles al definir las claves"
+  ],
+  "quiz": [
+    "¿Cómo se crea un diccionario vacío en Python?",
+    "¿Cuál es la diferencia entre 'nombre' y 'Nombre' como claves?"
+  ]
+}

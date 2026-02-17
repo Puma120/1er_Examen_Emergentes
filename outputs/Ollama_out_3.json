@@ -1,0 +1,14 @@
+{
+  "tema": "Manejo de archivos",
+  "nivel": "avanzado",
+  "respuesta_breve": "En Python, se pueden leer y escribir archivos de texto de manera segura utilizando funciones como `open()` con los parámetros adecuados (modo 'r' para lectura, 'w' para escritura, 'a' para append) y métodos como `read()`, `write()`, `seek()` y `close()`.",
+  "ejemplo_codigo": "with open('archivo.txt', 'r') as file: content = file.read()\nwith open('archivo.txt', 'a') as file: file.write('Nueva línea de texto')",
+  "errores_comunes": [
+    "No cerrar el archivo con `file.close()` después de usarlo",
+    "Usar métodos inseguros como `readlines()` sin saber cuántos elementos se leerán"
+  ],
+  "quiz": [
+    "¿Cómo se abre un archivo en modo lectura y escritura simultáneo?",
+    "¿Qué método se utiliza para agregar texto al final de un archivo existente?"
+  ]
+}

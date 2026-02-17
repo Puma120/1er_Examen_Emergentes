@@ -1,0 +1,15 @@
+{
+  "tema": "Listas de comprensión",
+  "nivel": "intermedio",
+  "respuesta_breve": "Las listas de comprensión ofrecen una sintaxis compacta para crear listas a partir de iterables existentes. Funcionan aplicando una expresión a cada elemento de un iterable, opcionalmente filtrando elementos con una condición. Deben usarse para mejorar la legibilidad y concisión del código cuando la lógica de transformación es sencilla, evitando bucles for extensos.",
+  "ejemplo_codigo": "numeros = [1, 2, 3, 4, 5, 6]\n# Crear una lista con el cuadrado de los números pares\ncuadrados_pares = [x**2 for x in numeros if x % 2 == 0]\nprint(cuadrados_pares)  # Salida: [4, 16, 36]",
+  "errores_comunes": [
+    "Anidar demasiadas comprensiones, lo que sacrifica la legibilidad del código.",
+    "Confundir la posición del 'if' de filtrado (al final) con el 'if-else' de expresión (al principio).",
+    "Utilizarlas para ejecutar funciones con efectos secundarios en lugar de generar una nueva lista."
+  ],
+  "quiz": [
+    "¿Cuál es el resultado de la expresión [n * 10 for n in range(3)]?",
+    "¿En qué parte de la sintaxis se coloca la condición 'if' cuando se usa únicamente para filtrar elementos de la lista original?"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "tema": "Listas de comprensión",
+  "nivel": "avanzado",
+  "respuesta_breve": "Las listas de comprensión son una construcción sintáctica que permite crear listas a partir de otros iterables de forma concisa y eficiente. A nivel avanzado, se destacan por su rendimiento superior frente a los bucles 'for' tradicionales debido a que la iteración ocurre a nivel de C en el intérprete. Se deben usar para transformaciones y filtrados claros, pero es crucial evitar el anidamiento excesivo que comprometa la legibilidad y preferir expresiones generadoras cuando se manejan volúmenes de datos que no caben en memoria.",
+  "ejemplo_codigo": "# Aplanamiento de una matriz con filtrado condicional\nmatrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\n# Extraer solo números pares de sublistas cuya suma sea mayor a 5\nresult = [num for row in matrix if sum(row) > 5 for num in row if num % 2 == 0]\nprint(result)  # Output: [4, 6, 8]\n\n# Uso de if-else dentro de la expresión\nlabels = ['alto' if x > 5 else 'bajo' for x in range(10)]\nprint(labels)",
+  "errores_comunes": [
+    "Abusar del anidamiento (más de dos niveles), lo que hace que el código sea casi imposible de leer y mantener.",
+    "Utilizar listas de comprensión para producir efectos secundarios (como llamadas a funciones que modifican estados externos) en lugar de simplemente transformar datos.",
+    "No considerar el consumo de memoria: crear una lista gigante en memoria cuando una expresión generadora (generator expression) sería más eficiente."
+  ],
+  "quiz": [
+    "¿Cuál es la diferencia fundamental en términos de evaluación de memoria entre una lista de comprensión y una expresión generadora?",
+    "¿Cómo afecta el 'scope' (ámbito) de la variable de iteración en una lista de comprensión a las variables del entorno local en Python 3?"
+  ]
+}
